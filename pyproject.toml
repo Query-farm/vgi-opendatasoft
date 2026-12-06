@@ -1,6 +1,6 @@
 [project]
 name = "vgi-opendatasoft-worker"
-version = "0.2.0"
+version = "0.2.1"
 description = "Any Opendatasoft (Huwise) open-data portal as DuckDB SQL, with ODSQL pushdown."
 readme = "README.md"
 license = "0BSD"
